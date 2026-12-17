@@ -28,3 +28,7 @@ Recipe selections are checked against the approved Scripture and repertoire supp
 ## Example
 
 The [Epiphany planning fixture](examples/plans/nz/en/2027-01-03.json) shows the public theme and supporting passage fields. It is an example for the New Zealand calendar in English.
+
+## License
+
+This project uses the [MIT License](LICENSE). The readings in the examples derive from the Liturgical Calendar API under the [Apache License 2.0](LiturgicalCalendarAPI.LICENSE).
